@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#0c1020"/>
+<rect x="0" y="0" width="280" height="900" rx="0" fill="#3f6212"/>
+<circle cx="48" cy="58" r="16" fill="#ffffff"/>
+<text x="76" y="64" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="22" font-weight="700" text-anchor="start">Lanternmill</text>
+<text x="32" y="98" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Busan · South Korea</text>
+<rect x="20" y="128" width="240" height="40" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+<text x="40" y="154" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">Folio</text>
+<text x="40" y="206" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Guest</text>
+<text x="40" y="258" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Money record</text>
+<text x="40" y="310" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Person</text>
+<text x="40" y="362" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Supplier</text>
+<text x="40" y="414" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Entry</text>
+<text x="320" y="64" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="32" font-weight="700" text-anchor="start">Hotel White Label</text>
+<text x="320" y="96" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Lanternmill desk · KRW</text>
+<rect x="320" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="340" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">ROOMS IN HOUSE</text>
+<text x="340" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">₩40,212</text>
+<text x="340" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">+7%</text>
+<rect x="588" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="608" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">ARRIVALS</text>
+<text x="608" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">62</text>
+<text x="608" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">today</text>
+<rect x="856" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="876" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">CREW ON SHIFT</text>
+<text x="876" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">13</text>
+<text x="876" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Busan</text>
+<rect x="1124" y="128" width="252" height="118" rx="18" fill="#171c2e"/>
+<text x="1144" y="164" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">VAT 10%</text>
+<text x="1144" y="202" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">12%</text>
+<text x="1144" y="226" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">KRW</text>
+<rect x="320" y="270" width="680" height="280" rx="20" fill="#171c2e"/>
+<text x="344" y="306" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">This week</text>
+<rect x="344.0" y="416.4301075268817" width="45.333333333333336" height="103.56989247311829" rx="6" fill="#829965"/>
+<rect x="397.3333333333333" y="348.0" width="45.333333333333336" height="172.0" rx="6" fill="#829965"/>
+<rect x="450.6666666666667" y="405.33333333333337" width="45.333333333333336" height="114.66666666666666" rx="6" fill="#829965"/>
+<rect x="504.0" y="462.6666666666667" width="45.333333333333336" height="57.33333333333333" rx="6" fill="#829965"/>
+<rect x="557.3333333333334" y="394.23655913978496" width="45.333333333333336" height="125.76344086021506" rx="6" fill="#829965"/>
+<rect x="610.6666666666667" y="451.5698924731183" width="45.333333333333336" height="68.43010752688171" rx="6" fill="#829965"/>
+<rect x="664.0" y="383.13978494623655" width="45.333333333333336" height="136.86021505376343" rx="6" fill="#829965"/>
+<rect x="717.3333333333334" y="440.4731182795699" width="45.333333333333336" height="79.5268817204301" rx="6" fill="#829965"/>
+<rect x="770.6666666666667" y="372.04301075268813" width="45.333333333333336" height="147.95698924731184" rx="6" fill="#829965"/>
+<rect x="824.0" y="429.3763440860215" width="45.333333333333336" height="90.6236559139785" rx="6" fill="#829965"/>
+<rect x="877.3333333333334" y="360.94623655913983" width="45.333333333333336" height="159.0537634408602" rx="6" fill="#829965"/>
+<rect x="930.6666666666667" y="418.2795698924731" width="45.333333333333336" height="101.72043010752688" rx="6" fill="#3f6212"/>
+<rect x="1020" y="270" width="380" height="580" rx="20" fill="#171c2e"/>
+<text x="1044" y="310" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Folio</text>
+<rect x="1044" y="338" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="360" r="8" fill="#3f6212"/>
+<text x="1086" y="358" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Hana Kim</text>
+<text x="1086" y="374" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">In house · Busan</text>
+<text x="1358" y="365" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,612</text>
+<rect x="1044" y="390" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="412" r="8" fill="#c9d3bd"/>
+<text x="1086" y="410" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Kenji Park</text>
+<text x="1086" y="426" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due in · Busan</text>
+<text x="1358" y="417" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,636</text>
+<rect x="1044" y="442" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="464" r="8" fill="#c9d3bd"/>
+<text x="1086" y="462" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Mei Kim</text>
+<text x="1086" y="478" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due out · Busan</text>
+<text x="1358" y="469" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,660</text>
+<rect x="1044" y="494" width="332" height="44" rx="10" fill="#171c2e"/>
+<circle cx="1066" cy="516" r="8" fill="#c9d3bd"/>
+<text x="1086" y="514" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Sora Park</text>
+<text x="1086" y="530" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Hold · Busan</text>
+<text x="1358" y="521" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,684</text>
+<rect x="320" y="570" width="680" height="280" rx="20" fill="#171c2e"/>
+<text x="344" y="610" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Money record</text>
+<text x="344" y="640" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Linh Kim</text>
+<text x="640" y="640" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">In house</text>
+<text x="970" y="640" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,634</text>
+<text x="344" y="686" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Jiwoo Park</text>
+<text x="640" y="686" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Due in</text>
+<text x="970" y="686" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,658</text>
+<text x="344" y="732" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">An Kim</text>
+<text x="640" y="732" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Due out</text>
+<text x="970" y="732" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,682</text>
+<text x="344" y="778" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Riku Park</text>
+<text x="640" y="778" fill="#3f6212" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Hold</text>
+<text x="970" y="778" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">₩1,706</text>
+</svg>
